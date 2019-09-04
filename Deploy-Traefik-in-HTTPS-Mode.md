@@ -8,9 +8,9 @@ Environment Variables Required for HTTPS Mode:
 Deploy the Traefik Stack:
 
 ```
-$ EMAIL=me@mydomain.com DOMAIN=mydomain.com PROTOCOL=http bash deploy.sh
+$ EMAIL=me@mydomain.com DOMAIN=mydomain.com PROTOCOL=https bash deploy.sh
 Username for Traefik UI: ruan
-Password for Traefik UI: deploying traefik stack in http mode
+Password for Traefik UI: deploying traefik stack in https mode
 Creating network public
 Creating config proxy_traefik_htpasswd
 Creating service proxy_traefik
@@ -28,4 +28,6 @@ ID                  NAME                MODE                REPLICAS            
 
 Navigating to the Traefik Dashboard, after providing your username and password, you should see the Traefik UI:
 
-![](![image](https://user-images.githubusercontent.com/50801771/64283759-56b0a680-cf58-11e9-9f85-6721ab3b1500.png))
+![image](https://user-images.githubusercontent.com/50801771/64284457-eefb5b00-cf59-11e9-90cb-eeb2b417c80c.png)
+
+Note: I don't own `mydomain.com` therefore I am using the traefik default cert, that will be why it's showing not secure.
