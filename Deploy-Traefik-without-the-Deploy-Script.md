@@ -31,7 +31,7 @@ Stack takes the following environment variables:
 - EMAIL=user@domain.com (email for acme)
 - DOMAIN=yourdomain.com (base domain)
 
-See [docker-compose_http.yml](docker-compose_http.yml) if you are interested in a **HTTP only proxy**.
+See [docker-compose_http.yml](https://github.com/bekkerstacks/traefik/blob/master/docker-compose_http.yml) if you are interested in a **HTTP only proxy**.
 
 ### Exposed Endpoints:
 
