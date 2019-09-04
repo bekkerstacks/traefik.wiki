@@ -1,4 +1,3 @@
-### Create a Sample App with Traefik
 
 #### HTTP Endpoint:
 
